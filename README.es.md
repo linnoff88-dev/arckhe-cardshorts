@@ -1,6 +1,6 @@
 # cardshorts
 
-[![cardshorts](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![cardshorts](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cardshorts/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ cardshorts es una herramienta de lêÂ­nea de comandos que crea videos cortos
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-cardshorts/
 
 Short 9:16 provocador y narrado, a partir de **cards HTML**, con un archivo de guion y un comando.
 

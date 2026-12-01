@@ -10,7 +10,7 @@ description: >-
 
 # cardshorts ê¢â¬â shorts de cards narrados
 
-Motor: `~/projetos/cardshorts/cardshorts.py` (repo linnoff88-dev/cardshorts). Tudo local: voz Chatterbox
+Motor: `~/projetos/arckhe-cardshorts/cardshorts.py` (repo linnoff88-dev/cardshorts). Tudo local: voz Chatterbox
 (ARCKHêvox), conferêÂªncia Whisper large-v3, imagens FLUX.2 klein (ARCKHêimg :8000), cards no Chrome
 headless, montagem ffmpeg. Nada pago, nenhuma API externa (o envio ao Telegram êÂ© sêÂ³ quando pedido).
 

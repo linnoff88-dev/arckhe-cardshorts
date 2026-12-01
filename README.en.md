@@ -1,6 +1,6 @@
 # cardshorts
 
-[![cardshorts](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![cardshorts](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cardshorts/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ cardshorts is a command-line tool that creates short vertical videos (Reels, Sho
 
 ## ðŸ“– User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-cardshorts/
 
 A provocative, narrated 9:16 short built from **HTML cards** â€” with one script file and one command.
 
