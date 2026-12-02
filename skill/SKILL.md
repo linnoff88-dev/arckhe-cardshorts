@@ -11,7 +11,7 @@ description: >-
 # cardshorts ê¢â¬â shorts de cards narrados
 
 Motor: `~/projetos/arckhe-cardshorts/cardshorts.py` (repo linnoff88-dev/cardshorts). Tudo local: voz Chatterbox
-(ARCKHêvox), conferêÂªncia Whisper large-v3, imagens FLUX.2 klein (ARCKHêimg :8000), cards no Chrome
+(ARCKHÉvox), conferêÂªncia Whisper large-v3, imagens FLUX.2 klein (ARCKHÉimg :8000), cards no Chrome
 headless, montagem ffmpeg. Nada pago, nenhuma API externa (o envio ao Telegram êÂ© sêÂ³ quando pedido).
 
 ## Fluxo
@@ -42,9 +42,9 @@ headless, montagem ffmpeg. Nada pago, nenhuma API externa (o envio ao Telegram �
 ## Regras de texto
 
 - Falas **escritas como se fala**: nêÂºmeros por extenso ("quatrocentos e trinta e seis milhêÂµes"),
-  "ARCKHê ponto club", siglas que a voz erra viram grafia fonêÂ©tica ("êÂ³ êÂ©sse uêÂ³rk").
+  "ARCKHÉ ponto club", siglas que a voz erra viram grafia fonêÂ©tica ("êÂ³ êÂ©sse uêÂ³rk").
 - 30 s ê¢â°Ë 65ê¢â¬â75 palavras no total. 4ê¢â¬â5 cenas. Uma fala por card, 3ê¢â¬â9 s cada.
-- Fecho com CTA: ARCKHê AI grêÂ¡tis (OSWork, GestêÂ£o de IA e Agentes).
+- Fecho com CTA: ARCKHÉ AI grêÂ¡tis (OSWork, GestêÂ£o de IA e Agentes).
 
 ## Regras de conteêÂºdo (nêÂ£o negociêÂ¡veis)
 

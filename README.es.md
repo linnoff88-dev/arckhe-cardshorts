@@ -6,7 +6,7 @@
 
 ## QuêÂ© es
 
-cardshorts es una herramienta de lêÂ­nea de comandos que crea videos cortos verticales (Reels, Shorts, TikTok) a partir de un archivo de texto. Cada escena tiene un diêÂ¡logo y una pantalla lista (un "card"). La herramienta graba la narraciêÂ³n con una voz clonada, verifica que la voz haya dicho bien el texto, genera las imêÂ¡genes y entrega el MP4 con subtêÂ­tulos palabra por palabra, en 30 segundos como mêÂ¡ximo. Es para quien quiere publicar videos provocadores con frecuencia sin editar a mano. Corre en tu computadora, con tarjeta de video y los proyectos de voz e imagen de ARCKHê instalados.
+cardshorts es una herramienta de lêÂ­nea de comandos que crea videos cortos verticales (Reels, Shorts, TikTok) a partir de un archivo de texto. Cada escena tiene un diêÂ¡logo y una pantalla lista (un "card"). La herramienta graba la narraciêÂ³n con una voz clonada, verifica que la voz haya dicho bien el texto, genera las imêÂ¡genes y entrega el MP4 con subtêÂ­tulos palabra por palabra, en 30 segundos como mêÂ¡ximo. Es para quien quiere publicar videos provocadores con frecuencia sin editar a mano. Corre en tu computadora, con tarjeta de video y los proyectos de voz e imagen de ARCKHÉ instalados.
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
@@ -53,7 +53,7 @@ cenas:
       <section class="card" style="background:#000">...</section>
 ```
 
-Escribe los diêÂ¡logos como se habla: nêÂºmeros en letras, "ARCKHê ponto club".
+Escribe los diêÂ¡logos como se habla: nêÂºmeros en letras, "ARCKHÉ ponto club".
 
 ## Estilos
 
@@ -76,8 +76,8 @@ Ejemplos listos en `exemplos/<estilo>/roteiro.yaml`.
 
 ## Requisitos
 
-- ARCKHêvox (proyecto ARCKHê) con `tts_direct.py` (Chatterbox) y `transcrever_v1.py` (Whisper)
-- servidor de imêÂ¡genes compatible con `POST /generate` (ARCKHêimg, FLUX.2 klein)
+- ARCKHÉvox (proyecto ARCKHÉ) con `tts_direct.py` (Chatterbox) y `transcrever_v1.py` (Whisper)
+- servidor de imêÂ¡genes compatible con `POST /generate` (ARCKHÉimg, FLUX.2 klein)
 - `ffmpeg` con libass, Chrome headless shell de Playwright, Python 3 + PyYAML
 - Rutas ajustables con variables `CS_*` o `config.yaml` (ver el inicio de `cardshorts.py`)
 

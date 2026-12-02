@@ -40,8 +40,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHê{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHê:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -122,9 +122,9 @@
   <a class="brand" href="#top"><span class="emoji">ê°Å¸Å½Â¬</span> cardshorts</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHê" href="https://ARCKHê AI" target="_blank" rel="noopener">ARCKHê AI</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://ARCKHê.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">QuêÂ© es</a>
@@ -156,7 +156,7 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
-  <p>cardshorts es una herramienta de lêÂ­nea de comandos que crea videos cortos verticales (Reels, Shorts, TikTok) a partir de un archivo de texto. Cada escena tiene un diêÂ¡logo y una pantalla lista (un "card"). La herramienta graba la narraciêÂ³n con una voz clonada, verifica que la voz haya dicho bien el texto, genera las imêÂ¡genes y entrega el MP4 con subtêÂ­tulos palabra por palabra, en 30 segundos como mêÂ¡ximo. Es para quien quiere publicar videos provocadores con frecuencia sin editar a mano. Corre en tu computadora, con tarjeta de video y los proyectos de voz e imagen de ARCKHê instalados.</p>
+  <p>cardshorts es una herramienta de lêÂ­nea de comandos que crea videos cortos verticales (Reels, Shorts, TikTok) a partir de un archivo de texto. Cada escena tiene un diêÂ¡logo y una pantalla lista (un "card"). La herramienta graba la narraciêÂ³n con una voz clonada, verifica que la voz haya dicho bien el texto, genera las imêÂ¡genes y entrega el MP4 con subtêÂ­tulos palabra por palabra, en 30 segundos como mêÂ¡ximo. Es para quien quiere publicar videos provocadores con frecuencia sin editar a mano. Corre en tu computadora, con tarjeta de video y los proyectos de voz e imagen de ARCKHÉ instalados.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
@@ -192,9 +192,9 @@
   <h2>QuêÂ© necesitas tener instalado</h2>
   <p class="sub">Las rutas se pueden cambiar con variables <code>CS_*</code> o con un <code>config.yaml</code> en la raêÂ­z del proyecto.</p>
   <div class="grid g3">
-    <div class="card"><h3>Voz y transcripciêÂ³n</h3><p>ARCKHêvox con <code>tts_direct.py</code> (Chatterbox) y <code>transcrever_v1.py</code> (Whisper large-v3), y un audio de referencia de la voz.</p><pre><span class="k">export</span> CS_ARCKHêVOX=~/projetos/ARCKHêvox
+    <div class="card"><h3>Voz y transcripciêÂ³n</h3><p>ARCKHÉvox con <code>tts_direct.py</code> (Chatterbox) y <code>transcrever_v1.py</code> (Whisper large-v3), y un audio de referencia de la voz.</p><pre><span class="k">export</span> CS_ARCKHÉVOX=~/projetos/ARCKHÉvox
 <span class="k">export</span> CS_VOZES=~/minhas-vozes   <span class="c"># nei.wav, etc.</span></pre></div>
-    <div class="card"><h3>ImêÂ¡genes</h3><p>Servidor con <code>POST /generate</code> (ARCKHêimg con FLUX.2 klein).</p><pre><span class="k">export</span> CS_IMAGEM_API=<span class="s">http://localhost:8000/generate</span></pre></div>
+    <div class="card"><h3>ImêÂ¡genes</h3><p>Servidor con <code>POST /generate</code> (ARCKHÉimg con FLUX.2 klein).</p><pre><span class="k">export</span> CS_IMAGEM_API=<span class="s">http://localhost:8000/generate</span></pre></div>
     <div class="card"><h3>Montaje</h3><p>ffmpeg con libass, Chrome headless de Playwright y Python 3 con PyYAML.</p><pre><span class="k">npx</span> playwright install chromium-headless-shell
 <span class="k">pip</span> install pyyaml</pre></div>
   </div>
@@ -220,7 +220,7 @@
 
   <div class="step"><div class="b">3</div><div>
     <h3>Escribe el guion</h3>
-    <p>Un diêÂ¡logo por escena, escrito como se habla: nêÂºmeros en letras, "ARCKHê ponto club". En 30 segundos caben unas 70 palabras.</p>
+    <p>Un diêÂ¡logo por escena, escrito como se habla: nêÂºmeros en letras, "ARCKHÉ ponto club". En 30 segundos caben unas 70 palabras.</p>
 <pre><span class="k">estilo:</span> versus
 <span class="k">max_seg:</span> 30
 <span class="k">musica:</span> true
@@ -304,7 +304,7 @@
     <div class="pill">Python</div><div class="pill">Chatterbox</div><div class="pill">Whisper</div><div class="pill">FLUX.2 klein</div><div class="pill">ffmpeg</div>
     <p style="margin-top:18px">cardshorts êÂ· MIT êÂ·
       <a href="https://github.com/linnoff88-dev/arckhe-cardshorts">linnoff88-dev/cardshorts</a> êÂ·
-      <a href="https://ARCKHê AI">ARCKHê AI</a></p>
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 
