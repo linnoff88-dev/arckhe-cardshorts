@@ -1,6 +1,1 @@
-/* celular — interface de telefone: notificaçêo, busca, fila e enquete SIM/NêO */
-.cap{position:absolute;left:80px;right:80px;font-weight:800;font-size:76px;line-height:1.08;letter-spacing:-1.5px}
-.sml{position:absolute;left:80px;right:80px;bottom:70px;font-size:28px;color:rgba(255,255,255,.55)}
-.res{background:#fff;border-radius:28px;padding:34px 40px;margin-bottom:26px}
-.res div{font-size:34px;color:#777;margin-top:6px}
-.res .rdx{color:#c8322a}
+.cap{font-size:76px;font-weight:800;letter-spacing:-1.5px;line-height:1.08}.cap,.sml{left:80px;position:absolute;right:80px}.sml{bottom:70px;color:hsla(0,0%,100%,.55);font-size:28px}.res{background:#fff;border-radius:28px;margin-bottom:26px;padding:34px 40px}.res div{color:#777;font-size:34px;margin-top:6px}.res .rdx{color:#c8322a}

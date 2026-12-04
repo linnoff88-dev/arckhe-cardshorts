@@ -20,7 +20,7 @@ cenas:
     campos: {fundo: "img:gerente", aviso: "LUGAR RESERVADO", detalhe: 'para: <b style="color:#c8322a">HUMANOIDE</b>', titulo: 'ESPERAR <span class="rd">PODE CUSTAR SEU LUGAR.</span>'}
   - fala: "Preencha o seu: ARCKH� ponto club, grátis."
     molde: formulario-preenchido
-    campos: {titulo: "PLANO DE TRANSI�?�fO", subtitulo: "VERS�fO ARCKH�", item1: "1. Trabalhador:", resp1: "aprender IA no ARCKH� AI", item2: "2. Gerente:", resp2: "gestêo de agentes, grátis", item3: "3. Custo:", resp3: "R$ 0,00", carimbo: "PREENCHIDO"}
+    campos: {titulo: "PLANO DE TRANSI�?�fO", subtitulo: "VERS�fO ARCKH�", item1: "1. Trabalhador:", resp1: "aprender IA no ARCKH� AI", item2: "2. Gerente:", resp2: "gestão de agentes, grátis", item3: "3. Custo:", resp3: "R$ 0,00", carimbo: "PREENCHIDO"}
   - fala: "Garanta o seu espaço."
     molde: certificado
-    campos: {nome: "você", texto: "pela qualificaçêo em<br><b>inteligência artificial</b>", ano: "2027", marca: "ARCKH� AI · GRÁTIS", titulo: 'GARANTA SEU <span class="y">ESPA�?O.</span>'}
+    campos: {nome: "você", texto: "pela qualificação em<br><b>inteligência artificial</b>", ano: "2027", marca: "ARCKH� AI · GRÁTIS", titulo: 'GARANTA SEU <span class="y">ESPA�?O.</span>'}
