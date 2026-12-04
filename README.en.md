@@ -1,6 +1,6 @@
 # cardshorts
 
-[![cardshorts](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cardshorts/
+[![cardshorts](https://linnoff88-dev.github.io/arckhe-cardshorts/guia/)](https://linnoff88-dev.github.io/arckhe-cardshorts/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
