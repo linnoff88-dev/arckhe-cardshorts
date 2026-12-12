@@ -20,6 +20,6 @@ cenas:
   - fala: "Você já aprendeu a gerir esse trabalho?"
     molde: recibo-enquete
     campos: {titulo: "CONFIRA", subtitulo: "SUA QUALIFICAÇÃO", pergunta: "Você já sabe gerir agentes de IA?", opcao1: "SIM", opcao2: "NÃO", rodape: "Responda nos comentários."}
-  - fala: "Os cursos do ARCKHê ponto club custam zero reais."
+  - fala: "Os cursos do ARCKHÉ ponto club custam zero reais."
     molde: recibo
-    campos: {titulo: "ARCKHê AI", subtitulo: "CURSOS DE IA", linhas: '<div class="l"><span>OSWORK</span><span>R$ 0,00</span></div><div class="l"><span>GESTÃO DE AGENTES</span><span>R$ 0,00</span></div><hr><div class="l b"><span>TOTAL</span><span>R$ 0,00</span></div>', fonte: "ARCKHê AI"}
+    campos: {titulo: "ARCKHÉ AI", subtitulo: "CURSOS DE IA", linhas: '<div class="l"><span>OSWORK</span><span>R$ 0,00</span></div><div class="l"><span>GESTÃO DE AGENTES</span><span>R$ 0,00</span></div><hr><div class="l b"><span>TOTAL</span><span>R$ 0,00</span></div>', fonte: "ARCKHÉ AI"}

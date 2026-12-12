@@ -25,7 +25,7 @@ HOME = Path.home()
 
 # Caminhos locais. Cada um pode ser trocado por variável de ambiente ou por config.yaml na raiz.
 CFG = {
-    "ARCKHêvox": os.environ.get("CS_ARCKHêVOX", str(HOME / "projetos/ARCKHêvox")),
+    "ARCKHÉvox": os.environ.get("CS_ARCKHÉVOX", str(HOME / "projetos/ARCKHÉvox")),
     "vozes": os.environ.get("CS_VOZES", str(HOME / "projetos/timesmkt3/media/voice-refs")),
     "imagem_api": os.environ.get("CS_IMAGEM_API", "http://localhost:8000/generate"),
     "imagem_modelo": os.environ.get("CS_IMAGEM_MODELO", "flux2-klein"),
@@ -133,7 +133,7 @@ WHISPER_PORTA = int(os.environ.get("CS_WHISPER_PORTA", "7871"))
 
 
 def _whisper_residente(w16, palavras):
-    """Whisper que carrega o modelo UMA vez (ARCKHêvox/whisper_daemon.py, 15/10/2026): sobe o daemon se não
+    """Whisper que carrega o modelo UMA vez (ARCKHÉvox/whisper_daemon.py, 15/10/2026): sobe o daemon se não
     estiver no ar e transcreve por ele. Devolve os segmentos, ou None para cair no caminho antigo."""
     if os.environ.get("CS_WHISPER_RESIDENTE", "1") == "0":
         return None
@@ -152,7 +152,7 @@ def _whisper_residente(w16, palavras):
                 fcntl.flock(lk, fcntl.LOCK_EX)
                 if not no_ar():
                     subprocess.Popen([os.environ.get("CS_WHISPER_PY", str(HOME / "miniconda3/envs/chatterbox/bin/python3")),
-                                      "whisper_daemon.py", "--porta", str(WHISPER_PORTA)], cwd=CFG["ARCKHêvox"],
+                                      "whisper_daemon.py", "--porta", str(WHISPER_PORTA)], cwd=CFG["ARCKHÉvox"],
                                      stdout=open(HOME / ".cache/whisper_daemon.log", "a"), stderr=subprocess.STDOUT,
                                      start_new_session=True)
                     for _ in range(90):  # até 3 min para carregar o large-v3
@@ -169,7 +169,7 @@ def _whisper_residente(w16, palavras):
 
 
 def transcrever(wav, pasta, palavras=False):
-    """Transcrição local (Whisper large-v3 pelo ARCKHêvox). Devolve a lista de palavras ou segmentos."""
+    """Transcrição local (Whisper large-v3 pelo ARCKHÉvox). Devolve a lista de palavras ou segmentos."""
     pasta.mkdir(parents=True, exist_ok=True)
     w16 = pasta / "a16.wav"
     sh("ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ar", "16000", "-ac", "1", w16)
@@ -180,7 +180,7 @@ def transcrever(wav, pasta, palavras=False):
            "--src", os.environ.get("CS_LANG", "pt")]  # CS_LANG=es: reel traduzido (REA ES, 13/10/2026)
     if palavras:
         cmd.append("--words")
-    sh(*cmd, cwd=CFG["ARCKHêvox"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    sh(*cmd, cwd=CFG["ARCKHÉvox"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     segs = json.loads((pasta / "t/transcript.json").read_text())
     segs = segs.get("segments", segs) if isinstance(segs, dict) else segs
     return [w for s in segs for w in s.get("words", [])] if palavras else segs
@@ -228,7 +228,7 @@ def gerar_voz(r):
                 subprocess.run(["timeout", "900", "python3", "tts_direct.py", "--text", c["fala"], "--lang", "pt",
                                 "--engine", "chatterbox", "--ref", str(ref), "--outdir", str(tmp),
                                 "--exaggeration", str(v["exaggeration"]), "--cfg-weight", str(v["cfg_weight"]),
-                                "--temperature", str(v["temperature"])], cwd=CFG["ARCKHêvox"], stdout=lg, stderr=lg)
+                                "--temperature", str(v["temperature"])], cwd=CFG["ARCKHÉvox"], stdout=lg, stderr=lg)
             g = tmp / "generated.wav"
             if not g.exists():
                 log("  falhou a geração; veja", tmp / "log.txt")
@@ -354,7 +354,7 @@ def ts(t):
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 
-CORRECOES = {"garanda": "garanta", "enema": "ARCKHê"}
+CORRECOES = {"garanda": "garanta", "enema": "ARCKHÉ"}
 
 
 def legenda_ass(voz, tmp, correcoes):
@@ -489,7 +489,7 @@ def enviar(r, texto):
     log("enviado" if resp.get("ok") else f"falhou: {resp.get('description')}")
 
 
-MUSICA_PROMPT = ("dark tense cARCKHêtic documentary underscore, pulsing low synth bass, ticking clock percussion, steady driving rhythm, "
+MUSICA_PROMPT = ("dark tense cinematic documentary underscore, pulsing low synth bass, ticking clock percussion, steady driving rhythm, "
                  "ominous strings, news investigation mood, instrumental, no vocals, 100 bpm")
 
 
